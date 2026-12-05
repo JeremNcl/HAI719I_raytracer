@@ -1,0 +1,13 @@
+# Build
+main
+*.o
+
+# Rendered images
+rendu.ppm
+
+# Unused assets (textures and normal maps are not supported yet)
+data/normalMaps/
+data/sphereTextures/
+
+# Editor
+.vscode/
